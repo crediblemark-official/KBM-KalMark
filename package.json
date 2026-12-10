@@ -24,6 +24,9 @@
       "electron/**/*",
       "public/**/*"
     ],
+    "portable": {
+      "artifactName": "KBM-KalMark-Portable-${version}.${ext}"
+    },
     "win": {
       "target": [
         "nsis",
@@ -32,6 +35,7 @@
       "icon": "build/icon.ico"
     },
     "nsis": {
+      "artifactName": "KBM-KalMark-Setup-${version}.${ext}",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "shortcutName": "KBM-KalMark",
