@@ -65,6 +65,10 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           path: artifacts
+      - name: Zip all downloads
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          zip -j "KBM-KalMark-${VERSION}-Semua.zip" artifacts/android/*.apk artifacts/windows/*.exe
       - name: Build release notes
         run: |
           TAG="${GITHUB_REF_NAME}"
@@ -83,6 +87,7 @@ jobs:
             echo "| \`KBM-KalMark-${VERSION}-Android.apk\` | Aplikasi **Android**. Unduh di HP, lalu install (izinkan install dari sumber tidak dikenal). |"
             echo "| \`KBM-KalMark-Setup-${VERSION}.exe\` | **Installer Windows**. Memasang aplikasi ke komputer lengkap dengan shortcut. |"
             echo "| \`KBM-KalMark-Portable-${VERSION}.exe\` | **Windows portable**. Langsung dijalankan tanpa instalasi. |"
+            echo "| \`KBM-KalMark-${VERSION}-Semua.zip\` | **Unduh semua** file di atas (APK, installer, dan portable) dalam satu ZIP. |"
             echo
             echo "### Changelog"
             echo
@@ -99,3 +104,4 @@ jobs:
           files: |
             artifacts/android/*.apk
             artifacts/windows/*.exe
+            KBM-KalMark-*-Semua.zip
