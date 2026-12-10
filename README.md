@@ -1,4 +1,4 @@
-# KBM Pricing Calculator (KBM Pricing Pro)
+# KBM-KalMark
 
 Aplikasi kalkulator harga resmi dan pembuat memo quotation WhatsApp untuk tim marketing **Penerbit KBM Indonesia** (Depok, Sleman - Yogyakarta).
 

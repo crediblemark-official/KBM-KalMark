@@ -9,7 +9,7 @@ function createWindow() {
     height: 860,
     minWidth: 768,
     minHeight: 600,
-    title: 'KBM Pricing Calculator - Penerbit KBM Indonesia',
+    title: 'KBM-KalMark - Penerbit KBM Indonesia',
     icon: path.join(__dirname, '../public/icon.png'),
     autoHideMenuBar: true,
     webPreferences: {

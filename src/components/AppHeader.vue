@@ -22,7 +22,7 @@ const { activeTab, savedQuotes, showCartModal } = usePricingStore()
           class="brand-logo-img"
         />
         <div class="header-title">
-          <h1>KBM Pricing Pro</h1>
+          <h1>KBM-KalMark</h1>
           <p>Kalkulator Marketing & Penawaran WA</p>
         </div>
       </div>

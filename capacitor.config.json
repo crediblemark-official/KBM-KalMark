@@ -1,6 +1,6 @@
 {
   "appId": "com.penerbitkbm.calculator",
-  "appName": "KBM Calculator",
+  "appName": "KBM-KalMark",
   "webDir": "dist",
   "bundledWebRuntime": false,
   "server": {
